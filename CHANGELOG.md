@@ -27,6 +27,10 @@ All notable changes to this project are documented here. The format follows
   expired subscriptions are still deleted; the first listener error is returned once the loop ends.
   ([#1](https://github.com/ozkanozcan/laravel-webpush-rust/pull/1))
 
+### Thanks
+
+All four changes in this release came from [@AndreiTelteu](https://github.com/AndreiTelteu) ([#1](https://github.com/ozkanozcan/laravel-webpush-rust/pull/1), [#2](https://github.com/ozkanozcan/laravel-webpush-rust/pull/2), [#3](https://github.com/ozkanozcan/laravel-webpush-rust/pull/3), [#4](https://github.com/ozkanozcan/laravel-webpush-rust/pull/4)). Thank you.
+
 ## [0.1.1] - 2026-12-18
 
 ### Changed
