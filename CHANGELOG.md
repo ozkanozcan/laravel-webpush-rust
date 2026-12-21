@@ -4,6 +4,29 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/) (0.x releases may change the API between minor versions).
 
+## [Unreleased]
+
+### Added
+
+- `WEBPUSH_CONNECT_TIMEOUT` sets the connect timeout in seconds. The default stays at 10.
+  ([#3](https://github.com/ozkanozcan/laravel-webpush-rust/pull/3))
+- `WebPushConfig::table()` is public and returns a query builder for the configured subscriptions table.
+  `PushSubscription::ENDPOINT_MAX_LENGTH` holds the endpoint column length, 1024. ([#2](https://github.com/ozkanozcan/laravel-webpush-rust/pull/2))
+
+### Changed
+
+- **Breaking:** `Error` has a new variant, `Error::MessageValidation`. A declarative message with a blank `title`
+  or `navigate` now returns it; before it returned `Error::Message`. Code that matches `Error` exhaustively, or
+  that expects `Error::Message` for these two cases, has to be updated. ([#2](https://github.com/ozkanozcan/laravel-webpush-rust/pull/2))
+- The endpoint and VAPID subject error texts now name `http:` next to `https:`, as the checks already accepted
+  both. ([#4](https://github.com/ozkanozcan/laravel-webpush-rust/pull/4))
+
+### Fixed
+
+- A failing event listener no longer stops the channel. The remaining subscriptions still get their events and
+  expired subscriptions are still deleted; the first listener error is returned once the loop ends.
+  ([#1](https://github.com/ozkanozcan/laravel-webpush-rust/pull/1))
+
 ## [0.1.1] - 2026-12-18
 
 ### Changed
