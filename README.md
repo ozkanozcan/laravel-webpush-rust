@@ -59,7 +59,7 @@ Settings are read from the environment. Put them in `.env`:
 | `VAPID_PUBLIC_KEY` | none | Public key, unpadded base64url (65 bytes). The browser's `applicationServerKey`. |
 | `VAPID_PRIVATE_KEY` | none | Private key, unpadded base64url (32 bytes). |
 | `VAPID_PEM_FILE` | none | A PEM file with the key instead (`EC PRIVATE KEY` or `PRIVATE KEY`, P-256), relative to the application root. Wins over the two keys. |
-| `VAPID_SUBJECT` | `APP_URL` | A `mailto:` address or an `https:` URL. Safari refuses a missing or invalid subject. |
+| `VAPID_SUBJECT` | `APP_URL` | A `mailto:` address or an `http:` or `https:` URL. Safari refuses a missing or invalid subject. |
 | `WEBPUSH_DB_TABLE` | `push_subscriptions` | The subscriptions table. |
 | `WEBPUSH_DB_CONNECTION` | default connection | The database connection of that table. |
 | `WEBPUSH_AUTOMATIC_PADDING` | `true` | `true` pads every payload to 2820 bytes, `false` adds no padding, a number pads to that many bytes (at most 4078). |
