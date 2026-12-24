@@ -7,7 +7,7 @@ delivery to the push services of Chrome, Edge, Firefox and Safari, with a standa
 framework. It is the Rust counterpart of the PHP package
 [`laravel-notification-channels/webpush`](https://github.com/laravel-notification-channels/webpush).
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.4.x) is in beta and its API may change before 1.0. All framework code
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.4.x and 0.5.x) is in beta and its API may change before 1.0. All framework code
 > in this crate lives in the `integration` module behind the `laravel` feature, so a framework change only touches that
 > layer. The core client, keys and message builders do not depend on the framework.
 
